@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: volc-speech-python-sdk
+Version: 0.1.0
+Requires-Python: >=3.9
+Requires-Dist: Flask>=3.0.0
+Requires-Dist: Flask-SQLAlchemy>=3.1.1
+Requires-Dist: PyMySQL>=1.1.1
+Requires-Dist: websockets>=14.0
+Dynamic: requires-python

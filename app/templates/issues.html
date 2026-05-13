@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数字保安问题单管理</title>
+  <link rel="stylesheet" href="/static/issues.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <h1>问题单管理系统</h1>
+        <p>用于记录巡检发现的问题工单，并持续维护处理状态与复核结果。</p>
+      </div>
+      <button id="refreshBtn" class="primary ghost">刷新列表</button>
+    </header>
+
+    <section class="panel">
+      <div class="toolbar">
+        <h2>设备管理</h2>
+        <div class="filters">
+          <input id="deviceKeyword" placeholder="搜索设备id、序列号、名称、位置">
+          <button id="deviceSearchBtn" class="primary ghost">搜索</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>设备id</th>
+              <th>设备序列号</th>
+              <th>设备名称</th>
+              <th>通道号</th>
+              <th>状态</th>
+              <th>创建时间</th>
+            </tr>
+          </thead>
+          <tbody id="devicesTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="toolbar">
+        <h2>问题单列表</h2>
+        <div class="filters">
+          <input id="keyword" placeholder="搜索编号、标题、设备">
+          <select id="statusFilter">
+            <option value="">全部状态</option>
+            <option value="待处理">待处理</option>
+            <option value="处理中">处理中</option>
+            <option value="待复核">待复核</option>
+            <option value="已关闭">已关闭</option>
+          </select>
+          <button id="searchBtn" class="primary ghost">搜索</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>问题单编号</th>
+              <th>问题标题</th>
+              <th>关联设备</th>
+              <th>当前状态</th>
+              <th>汇报联系人</th>
+              <th>抄送联系人</th>
+              <th>最近发现时间</th>
+              <th>通知次数</th>
+              <th>复核结果</th>
+            </tr>
+          </thead>
+          <tbody id="issuesTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/issues.js"></script>
+</body>
+</html>
